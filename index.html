@@ -13,6 +13,24 @@
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 </head>
 <body>
+    <!-- Navigation Bar -->
+    <header class="navbar">
+        <div class="nav-container">
+            <a href="#hero" class="nav-logo">Bao <span class="text-accent">Nguyen</span></a>
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="#hero" class="nav-link active">Home</a></li>
+                    <li><a href="#about" class="nav-link">About</a></li>
+                    <li><a href="#tech" class="nav-link">Tech Stack</a></li>
+                    <li><a href="#projects" class="nav-link">Projects</a></li>
+                </ul>
+            </nav>
+            <a href="#contact" class="btn btn-outline nav-btn">Contact Me</a>
+            <div class="hamburger">
+                <i class="fa-solid fa-bars"></i>
+            </div>
+        </div>
+    </header>
     <div class="blob blob-1"></div>
     <div class="blob blob-2"></div>
     
@@ -37,10 +55,10 @@
                 <h2 class="section-title text-center">About <span class="text-gradient">Me</span></h2>
                 <div class="glass-card about-card">
                     <p>
-                        I am a passionate Full Stack Developer with a strong focus on building scalable E-commerce systems and integrating cutting-edge AI solutions. I believe that writing clean, maintainable code (strictly following ESLint) is the foundation of any great software product.
+                        I am a Full Stack Developer with practical experience in designing and building full-fledged E-commerce systems. My journey involves delivering real-world applications with varying architectures, from monolithic to microservices-inspired setups.
                     </p>
                     <p>
-                        My expertise bridges the gap between robust backend architectures and seamless, visually stunning frontend experiences. From working with LLMs like Groq Llama 3.1 and Gemini to engineering immersive user interfaces, I constantly push the boundaries of modern web development.
+                        I have successfully developed and deployed three major E-commerce platforms (Clothing, Sports Equipment, and Computer Retail), utilizing a diverse ecosystem of technologies including ReactJS, Next.js, Spring Boot, Laravel, and Node.js. I am also experienced in cross-platform mobile development using React Native (Expo) and managing complex databases like MySQL, MongoDB, and Redis.
                     </p>
                 </div>
             </div>
@@ -56,35 +74,35 @@
                 <div class="tech-grid">
                     <div class="glass-card tech-card">
                         <i class="fa-brands fa-react" style="color: #61DAFB;"></i>
-                        <span>React</span>
+                        <span>React / Native</span>
                     </div>
                     <div class="glass-card tech-card">
-                        <i class="fa-brands fa-js" style="color: #F7DF1E;"></i>
-                        <span>Next.js</span>
+                        <i class="fa-brands fa-js" style="color: #3178C6;"></i>
+                        <span>TypeScript</span>
                     </div>
                     <div class="glass-card tech-card">
                         <i class="fa-brands fa-node-js" style="color: #339933;"></i>
-                        <span>Node.js</span>
+                        <span>Node / Express</span>
                     </div>
                     <div class="glass-card tech-card">
-                        <i class="fa-brands fa-node" style="color: #ffffff;"></i>
-                        <span>Express</span>
+                        <i class="fa-brands fa-java" style="color: #6DB33F;"></i>
+                        <span>Spring Boot</span>
                     </div>
                     <div class="glass-card tech-card">
-                        <i class="fa-solid fa-database" style="color: #47A248;"></i>
-                        <span>MongoDB</span>
+                        <i class="fa-brands fa-laravel" style="color: #FF2D20;"></i>
+                        <span>Laravel</span>
                     </div>
                     <div class="glass-card tech-card">
                         <i class="fa-solid fa-database" style="color: #4479A1;"></i>
                         <span>MySQL</span>
                     </div>
                     <div class="glass-card tech-card">
-                        <i class="fa-brands fa-git-alt" style="color: #F05032;"></i>
-                        <span>Git</span>
+                        <i class="fa-solid fa-leaf" style="color: #47A248;"></i>
+                        <span>MongoDB</span>
                     </div>
                     <div class="glass-card tech-card">
-                        <i class="fa-brands fa-docker" style="color: #2496ED;"></i>
-                        <span>Docker</span>
+                        <i class="fa-solid fa-server" style="color: #DC382D;"></i>
+                        <span>Redis</span>
                     </div>
                 </div>
             </div>
@@ -95,31 +113,19 @@
             <div class="container reveal">
                 <div class="section-header text-left">
                     <h2 class="section-title">Featured <span class="text-gradient">Projects</span></h2>
-                    <p class="section-subtitle">Some of the impactful systems I've built recently.</p>
+                    <p class="section-subtitle">Some of the impactful E-commerce systems I've built.</p>
                 </div>
                 <div class="projects-grid">
                     <div class="glass-card project-card">
-                        <h3 class="project-title">SHOPVOT</h3>
-                        <p class="project-desc">A comprehensive laptop/computer e-commerce system featuring a Web client, Customer App, and Shipper App. Includes VNPay integration, Goong Maps for routing, and Socket.io for real-time chat.</p>
+                        <h3 class="project-title">Computer Electronics Store</h3>
+                        <p class="project-desc">A comprehensive computer e-commerce system. Features a robust Web client for customers and an accompanying Shipper App built with Expo. Powered by a high-performance backend utilizing multiple database systems.</p>
                         <div class="project-tags">
-                            <span class="tag">Next.js</span>
-                            <span class="tag">Node.js</span>
-                            <span class="tag">Socket.io</span>
-                            <span class="tag">VNPay</span>
-                        </div>
-                        <div class="project-links">
-                            <a href="#"><i class="fa-brands fa-github"></i></a>
-                            <a href="#"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
-                        </div>
-                    </div>
-                    <div class="glass-card project-card">
-                        <h3 class="project-title">Fashion E-commerce</h3>
-                        <p class="project-desc">A highly visual clothing store focusing on seamless UI/UX. Features smooth transitions, modern glassmorphism design, and a simplified wishlist/cart flow to maximize conversions.</p>
-                        <div class="project-tags">
-                            <span class="tag">React</span>
-                            <span class="tag">Vanilla CSS</span>
-                            <span class="tag">JS</span>
+                            <span class="tag">ReactJS</span>
+                            <span class="tag">React Native</span>
+                            <span class="tag">Node/Express</span>
+                            <span class="tag">MySQL</span>
                             <span class="tag">MongoDB</span>
+                            <span class="tag">Redis</span>
                         </div>
                         <div class="project-links">
                             <a href="#"><i class="fa-brands fa-github"></i></a>
@@ -128,12 +134,12 @@
                     </div>
                     <div class="glass-card project-card">
                         <h3 class="project-title">Racket Sports Shop</h3>
-                        <p class="project-desc">A specialized retail platform equipped with an optimized, minimalist admin dashboard designed for efficient contract and inventory management.</p>
+                        <p class="project-desc">A modern, fast web application for selling badminton and tennis rackets. Built with server-side rendering for optimal SEO and performance, backed by a solid PHP MVC architecture.</p>
                         <div class="project-tags">
                             <span class="tag">Next.js</span>
-                            <span class="tag">Express</span>
+                            <span class="tag">TypeScript</span>
+                            <span class="tag">Laravel</span>
                             <span class="tag">MySQL</span>
-                            <span class="tag">Ant Design</span>
                         </div>
                         <div class="project-links">
                             <a href="#"><i class="fa-brands fa-github"></i></a>
@@ -141,13 +147,13 @@
                         </div>
                     </div>
                     <div class="glass-card project-card">
-                        <h3 class="project-title">VELP Learning</h3>
-                        <p class="project-desc">An AI-integrated EdTech platform tailored for immersion learning. Features a robust Spaced Repetition System (SRS) and leverages LLMs for content generation and grading.</p>
+                        <h3 class="project-title">Fashion E-commerce</h3>
+                        <p class="project-desc">A stylish clothing store with a highly interactive user interface. Features smooth state management and dynamic product displays, fully integrated with a robust enterprise-grade Java backend.</p>
                         <div class="project-tags">
-                            <span class="tag">Llama 3.1</span>
-                            <span class="tag">Gemini AI</span>
-                            <span class="tag">Next.js</span>
-                            <span class="tag">PostgreSQL</span>
+                            <span class="tag">ReactJS</span>
+                            <span class="tag">JavaScript</span>
+                            <span class="tag">Spring Boot</span>
+                            <span class="tag">MySQL</span>
                         </div>
                         <div class="project-links">
                             <a href="#"><i class="fa-brands fa-github"></i></a>
