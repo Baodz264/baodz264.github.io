@@ -1,7 +1,7 @@
 document.addEventListener('DOMContentLoaded', () => {
     // Typewriter effect for Hero section
     const textElement = document.getElementById('typewriter');
-    const text = "Full Stack Developer & UI/UX Enthusiast";
+    const text = "Lập Trình Viên Full Stack & Đam Mê UI/UX";
     let index = 0;
 
     function typeWriter() {
